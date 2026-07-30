@@ -1,0 +1,49 @@
+customization:
+  distribution_code_name: Weasel
+  distribution_version: 0.17.4
+  generator: "Weasel::UIStyleSettings"
+  modified_time: "Thu Jul 30 10:36:47 2026"
+  rime_version: 1.13.1
+patch:
+  "style/color_scheme": soft_mint
+  # "style/color_scheme_dark": soft_mint_night
+  "style/font_point": 12
+  "style/font_face": "Maple Mono:41:5A, Maple Mono:61:7A, JetBrains Mono:30:39, HarmonyOS Sans SC, Segoe UI Emoji, Noto Color Emoji"
+  "style/label_format": ""
+  "style/layout/hilite_padding_y": 4
+  "style/layout/hilite_padding_x": 4
+  "style/layout/candidate_spacing": 10
+  "preset_color_schemes/soft_mint/name": "薄荷奶霜／Soft Mint"
+  "preset_color_schemes/soft_mint/author": "Copilot"
+  "preset_color_schemes/soft_mint/color_format": rgba
+  "preset_color_schemes/soft_mint/text_color": 0x2F3A45FF
+  "preset_color_schemes/soft_mint/label_color": 0x6F7D8CFF
+  "preset_color_schemes/soft_mint/comment_text_color": 0x7E8B99FF
+  "preset_color_schemes/soft_mint/back_color": 0xF4F8F8FF
+  "preset_color_schemes/soft_mint/border_color": 0xDDE7E7FF
+  "preset_color_schemes/soft_mint/shadow_color": 0x00000000
+  "preset_color_schemes/soft_mint/candidate_back_color": 0xF4F8F8FF
+  "preset_color_schemes/soft_mint/candidate_text_color": 0x2F3A45FF
+  "preset_color_schemes/soft_mint/hilited_back_color": 0xEAF3F3FF
+  "preset_color_schemes/soft_mint/hilited_text_color": 0x2F3A45FF
+  "preset_color_schemes/soft_mint/hilited_candidate_back_color": 0xD9ECE9FF
+  "preset_color_schemes/soft_mint/hilited_candidate_text_color": 0x1F2A33FF
+  "preset_color_schemes/soft_mint/hilited_label_color": 0x5F7485FF
+  "preset_color_schemes/soft_mint/hilited_comment_text_color": 0x5F7485FF
+  "preset_color_schemes/soft_mint_night/name": "薄荷夜幕／Soft Mint Night"
+  "preset_color_schemes/soft_mint_night/author": "Copilot"
+  "preset_color_schemes/soft_mint_night/color_format": rgba
+  "preset_color_schemes/soft_mint_night/text_color": 0xDCE6EEFF
+  "preset_color_schemes/soft_mint_night/label_color": 0x93A6B6FF
+  "preset_color_schemes/soft_mint_night/comment_text_color": 0x7E93A3FF
+  "preset_color_schemes/soft_mint_night/back_color": 0x1E252BFF
+  "preset_color_schemes/soft_mint_night/border_color": 0x2D3A42FF
+  "preset_color_schemes/soft_mint_night/shadow_color": 0x00000066
+  "preset_color_schemes/soft_mint_night/candidate_back_color": 0x1E252BFF
+  "preset_color_schemes/soft_mint_night/candidate_text_color": 0xDCE6EEFF
+  "preset_color_schemes/soft_mint_night/hilited_back_color": 0x263039FF
+  "preset_color_schemes/soft_mint_night/hilited_text_color": 0xE8F1F8FF
+  "preset_color_schemes/soft_mint_night/hilited_candidate_back_color": 0x35535DFF
+  "preset_color_schemes/soft_mint_night/hilited_candidate_text_color": 0xF3FAFFFF
+  "preset_color_schemes/soft_mint_night/hilited_label_color": 0xB7CBD8FF
+  "preset_color_schemes/soft_mint_night/hilited_comment_text_color": 0xB7CBD8FF
